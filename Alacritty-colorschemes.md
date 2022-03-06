@@ -1,4 +1,4 @@
-To use some alacritty colors, you should install git submodules
+To use some alacritty colorschemes, you should install git submodules
 
 ```sh
 dof submodule init
