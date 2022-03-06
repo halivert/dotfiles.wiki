@@ -1,3 +1,5 @@
 # Installation guide
 
-## Alacritty colorschemes
+[Getting started](./Getting-started)
+
+[Alacritty colorschemes](./Alacritty-colorschemes)
