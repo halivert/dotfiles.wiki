@@ -1,11 +1,4 @@
-To use some alacritty colorschemes, you should install git submodules
-
-```sh
-dof submodule init
-dof submodule update
-```
-
-Then link the preferred colorschemes
+Link the preferred colorschemes
 
 ```sh
 mkdir $HOME/.config/alacritty/colors
