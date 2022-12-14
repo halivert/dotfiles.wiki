@@ -16,6 +16,12 @@ Then checkout and move all the conflicting files
 dof checkout
 ```
 
+Then install submodules
+```sh
+dof submodule init
+dof submodule update
+```
+
 [Original source][1]
 
 ---
