@@ -37,3 +37,13 @@ Section "InputClass"
   Option      "XkbOptions" "compose:ralt"
 EndSection
 ```
+
+# Notifications
+```service
+# /usr/share/dbus-1/services/org.freedesktop.Notifications.service
+[D-BUS Service]
+Name=org.freedesktop.Notifications
+Exec=/usr/lib/notification-daemon-1.0/notification-daemon
+```
+
+[source](https://wiki.archlinux.org/title/Desktop_notifications)
