@@ -39,6 +39,8 @@ EndSection
 ```
 
 # Notifications
+Install libnotify and notification-daemon, and create the following file
+
 ```service
 # /usr/share/dbus-1/services/org.freedesktop.Notifications.service
 [D-BUS Service]
