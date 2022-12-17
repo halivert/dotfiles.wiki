@@ -1,7 +1,7 @@
 You should do previous steps to install this dotfiles before clone the repo, first add an alias to add the work tree and the git dir in the same command:
 
 ```sh
-alias dof=/usr/bin/git --git-dir=$HOME/.dotfiles/ --work-tree=$HOME
+alias dof="/usr/bin/git --git-dir=$HOME/.dotfiles/ --work-tree=$HOME"
 ```
 
 Then clone the bare repo in the git dir
